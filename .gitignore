@@ -1,2 +1,17 @@
-vendor/
-.phpunit.cache/
+# Composer and PHP tools
+/vendor/
+/auth.json
+/.phpunit.cache/
+/.phpunit.result.cache
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Temporary checkout used by release qualification
+/.kivo-workspace/
